@@ -1,0 +1,24 @@
+# Solo fuentes y entregables de la Raspberry Pi Pico
+/herramientas/
+/backups/
+/compilacion/
+/build/
+/salidas/
+/Mac/
+/versiones_mac/
+*.app/
+.DS_Store
+._*
+*.o
+*.a
+*.elf
+*.map
+*.bin
+*.d
+*.pcm
+*.raw
+__pycache__/
+.vscode/
+.idea/
+*.local
+.env
