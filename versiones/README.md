@@ -1,0 +1,16 @@
+# Historial de Pico Paisajes
+
+[Inicio](../README.md) · [Manual actual](../MANUAL.md) · [Verificación SHA-256](../firmware/SHA256SUMS)
+
+La primera fila contiene la versión actual. Cada carpeta conserva su descripción, el sketch de esa fecha y el UF2 para la Pico original. Los archivos se recompilaron con Arduino-Pico 6.5.0 y rutas de compilación genéricas. Los identificadores corresponden a las instantáneas originales. Las revisiones que solo cambian documentación o pruebas pueden compartir el mismo UF2.
+
+| Versión | Cambios | Descarga |
+|---|---|---|
+| [2026-12-22_12-04-57_z2luPJ](2026-12-22_12-04-57_z2luPJ/README.md) | ORBITA para drones lentos, RADAR para pulsos y LIBRE para explorar combinaciones más ásperas. Incluye Chaos por paisaje, ambiente estéreo, ataque y salida ajustables, bypass y deriva suave. | [UF2](https://github.com/FedeRepic/paisajes-rpico/raw/refs/heads/main/versiones/2026-12-22_12-04-57_z2luPJ/Pico_Paisajes.ino.uf2) |
+| [2026-12-14_16-13-53_rFYurk](2026-12-14_16-13-53_rFYurk/README.md) | El sistema de versiones incorpora README, pruebas y recursos. El programa coincide con la revisión anterior. | [UF2](https://github.com/FedeRepic/paisajes-rpico/raw/refs/heads/main/versiones/2026-12-14_16-13-53_rFYurk/Pico_Paisajes.ino.uf2) |
+| [2026-12-14_16-10-18_wjMCMe](2026-12-14_16-10-18_wjMCMe/README.md) | Añade ocho ondas de Adventure Kid (AK 02, 03, 05, 06, 09, 10, 13 y 15) a las formas existentes; incluye muestras originales, conversión y atribución. | [UF2](https://github.com/FedeRepic/paisajes-rpico/raw/refs/heads/main/versiones/2026-12-14_16-10-18_wjMCMe/Pico_Paisajes.ino.uf2) |
+| [2026-12-10_12-05-11_w7ILbm](2026-12-10_12-05-11_w7ILbm/README.md) | Secuenciador de 16 pasos, ocho formas de LFO, FM y transposición cromática, con pruebas y guía de uso ampliadas. | [UF2](https://github.com/FedeRepic/paisajes-rpico/raw/refs/heads/main/versiones/2026-12-10_12-05-11_w7ILbm/Pico_Paisajes.ino.uf2) |
+| [2026-12-10_12-04-09_EeQQM5](2026-12-10_12-04-09_EeQQM5/README.md) | Primera compilación con secuenciador de 16 pasos, ocho formas de LFO por voz, FM y transposición cromática. | [UF2](https://github.com/FedeRepic/paisajes-rpico/raw/refs/heads/main/versiones/2026-12-10_12-04-09_EeQQM5/Pico_Paisajes.ino.uf2) |
+| [2026-12-09_16-47-49_oWWah8](2026-12-09_16-47-49_oWWah8/README.md) | Cuatro contactos táctiles y aviso en pantalla durante la calibración inicial, con voz activa por defecto y silenciamiento momentáneo al tocar. | [UF2](https://github.com/FedeRepic/paisajes-rpico/raw/refs/heads/main/versiones/2026-12-09_16-47-49_oWWah8/Pico_Paisajes.ino.uf2) |
+| [2026-12-09_16-47-14_1PbUeu](2026-12-09_16-47-14_1PbUeu/README.md) | Primera compilación con cuatro entradas táctiles capacitivas por GPIO y resistencia, suavizado de activación y calibración inicial. Versión intermedia sin aviso de calibración en pantalla. | [UF2](https://github.com/FedeRepic/paisajes-rpico/raw/refs/heads/main/versiones/2026-12-09_16-47-14_1PbUeu/Pico_Paisajes.ino.uf2) |
+| [2026-12-09_16-10-04_u6lzff](2026-12-09_16-10-04_u6lzff/README.md) | Versión con seno para los osciladores, interfaz de valores grandes y visualización gráfica de las cuatro voces en la pantalla de Chaos. No incluye controles táctiles. | [UF2](https://github.com/FedeRepic/paisajes-rpico/raw/refs/heads/main/versiones/2026-12-09_16-10-04_u6lzff/Pico_Paisajes.ino.uf2) |

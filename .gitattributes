@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.uf2 binary
+*.wav binary
+recursos/AKWF/AdventureKidWaveforms.txt -text
